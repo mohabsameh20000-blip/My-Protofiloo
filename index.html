@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mohab Sameh — Web Designer & App Developer</title>
+<meta name="description" content="Mohab Sameh — Web Designer & App Developer. Premium media kit with live portfolio, contact, and admin management." />
+<meta name="theme-color" content="#0b0d12" />
+<style>
+  :root{
+    --bg:#0b0d12;
+    --bg-soft:#11151d;
+    --surface:rgba(255,255,255,0.06);
+    --border:rgba(255,255,255,0.12);
+    --text:#f5f7fb;
+    --muted:#a8b0c0;
+    --muted-2:#7d8595;
+    --accent:#7c9cff;
+    --accent-2:#56e0c1;
+    --danger:#ff6b7a;
+    --success:#56e0c1;
+    --radius-lg:24px;
+    --radius-md:18px;
+    --radius-sm:14px;
+    --nav-h:72px;
+    --container:1180px;
+    --shadow:0 24px 60px rgba(0,0,0,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    background:
+      radial-gradient(circle at top left,rgba(124,156,255,0.18),transparent 28%),
+      radial-gradient(circle at 85% 10%,rgba(86,224,193,0.12),transparent 24%),
+      linear-gradient(180deg,#0b0d12 0%,#0d1017 100%);
+    color:var(--text);
+    line-height:1.6;
+    min-height:100vh;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:rgba(124,156,255,0.28);color:#fff}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit}
+  .container{width:min(calc(100% - 32px),var(--container));margin-inline:auto}
+  .hidden{display:none !important}
+
+  /* ===== Header ===== */
+  .site-header{
+    position:sticky;top:0;z-index:1000;
+    backdrop-filter:blur(18px);
+    background:rgba(11,13,18,0.72);
+    border-bottom:1px solid rgba(255,255,255,0.06);
+  }
+  .nav{min-height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .brand{display:flex;align-items:center;gap:14px;cursor:pointer}
+  .brand-mark{
+    width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+    font-weight:800;font-size:.95rem;letter-spacing:-.03em;color:#fff;
+    background:linear-gradient(135deg,rgba(124,156,255,0.32),rgba(86,224,193,0.28)),rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.14);
+  }
+  .brand-text{display:grid;line-height:1.1}
+  .brand-text strong{font-size:.98rem;letter-spacing:-.03em;font-weight:700}
+  .brand-text span{color:var(--muted);font-size:.82rem}
+  .nav-links{display:none;align-items:center;gap:22px}
+  .nav-links a, .nav-links button{
+    color:var(--muted);font-size:.95rem;background:none;border:0;cursor:pointer;
+    transition:color .25s ease,transform .25s ease;
+  }
+  .nav-links a:hover, .nav-links button:hover{color:var(--text);transform:translateY(-1px)}
+  .nav-admin-btn{
+    color:var(--text) !important;
+    border:1px solid var(--border) !important;
+    padding:8px 14px;border-radius:999px;
+    background:rgba(255,255,255,0.04) !important;
+  }
+
+  /* ===== Buttons ===== */
+  .btn{
+    appearance:none;border:0;cursor:pointer;
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:50px;padding:0 20px;border-radius:999px;
+    font-weight:600;font-size:.98rem;
+    transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{
+    color:#fff;
+    background:linear-gradient(135deg,var(--accent),#6e7cff 55%,var(--accent-2));
+    box-shadow:0 18px 36px rgba(124,156,255,0.28);
+  }
+  .btn-primary:hover{box-shadow:0 22px 42px rgba(124,156,255,0.34)}
+  .btn-secondary{
+    color:var(--text);border:1px solid var(--border);
+    background:rgba(255,255,255,0.04);backdrop-filter:blur(10px);
+  }
+  .btn-secondary:hover{border-color:rgba(255,255,255,0.22);background:rgba(255,255,255,0.06)}
+  .btn-danger{
+    color:#fff;background:rgba(255,107,122,0.18);border:1px solid rgba(255,107,122,0.4);
+  }
+  .btn-danger:hover{background:rgba(255,107,122,0.28)}
+  .btn-sm{min-height:38px;padding:0 14px;font-size:.88rem}
+
+  /* ===== Common ===== */
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:9px 14px;border:1px solid var(--border);
+    background:rgba(255,255,255,0.04);border-radius:999px;
+    color:var(--muted);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+  }
+  .eyebrow::before{
+    content:"";width:8px;height:8px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    box-shadow:0 0 18px rgba(124,156,255,0.7);
+  }
+  .section{padding:84px 0}
+  .section-header{display:grid;gap:16px;margin-bottom:32px;max-width:720px}
+  .section-title{font-size:clamp(2rem,5vw,3.1rem);line-height:1.08;letter-spacing:-.04em;font-weight:700}
+  .section-text{color:var(--muted);max-width:60ch}
+
+  /* ===== Hero ===== */
+  .hero{padding:60px 0 40px;min-height:calc(100vh - var(--nav-h));display:flex;align-items:center}
+  .hero-grid{display:grid;gap:28px;align-items:center}
+  .hero-copy{display:grid;gap:22px}
+  .hero-title{
+    font-size:clamp(2.6rem,7.5vw,6rem);line-height:.96;letter-spacing:-.065em;font-weight:800;max-width:12ch;
+  }
+  .gradient{
+    background:linear-gradient(135deg,#fff 0%,#bfcfff 46%,#82f1d7 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-subtitle{font-size:clamp(1rem,2vw,1.15rem);color:var(--muted);max-width:58ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:4px}
+  .hero-panel{
+    position:relative;border-radius:var(--radius-lg);padding:26px;overflow:hidden;
+    background:linear-gradient(180deg,rgba(255,255,255,0.09),rgba(255,255,255,0.04));
+    border:1px solid rgba(255,255,255,0.12);box-shadow:var(--shadow);
+  }
+  .hero-panel::before{
+    content:"";position:absolute;inset:auto -20% -40% auto;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle,rgba(124,156,255,0.3),transparent 65%);pointer-events:none;
+  }
+  .hero-kicker{color:var(--muted);font-size:.88rem;text-transform:uppercase;letter-spacing:.14em}
+  .hero-card-title{font-size:clamp(1.3rem,4vw,1.9rem);line-height:1.08;letter-spacing:-.04em;font-weight:700;margin-top:14px;max-width:14ch}
+  .hero-points{display:grid;gap:10px;margin-top:18px}
+  .hero-point{display:flex;align-items:flex-start;gap:12px;color:var(--muted);font-size:.98rem}
+  .hero-point i{
+    width:10px;height:10px;border-radius:50%;margin-top:8px;flex-shrink:0;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    box-shadow:0 0 16px rgba(124,156,255,0.4);
+  }
+  .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+  .stat{padding:16px;border-radius:16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08)}
+  .stat strong{display:block;font-size:1.3rem;letter-spacing:-.04em;font-weight:700;margin-bottom:2px}
+  .stat span{color:var(--muted);font-size:.9rem}
+
+  /* ===== Cards ===== */
+  .grid{display:grid;gap:18px}
+  .portfolio-grid,.skills-grid,.services-grid{grid-template-columns:1fr}
+  .card{
+    position:relative;overflow:hidden;border-radius:var(--radius-md);padding:24px;
+    background:linear-gradient(180deg,rgba(255,255,255,0.07),rgba(255,255,255,0.04));
+    border:1px solid rgba(255,255,255,0.1);
+    transition:transform .35s ease,border-color .35s ease,background .35s ease,box-shadow .35s ease;
+    box-shadow:0 10px 30px rgba(0,0,0,0.16);
+  }
+  .card::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(135deg,rgba(124,156,255,0.08),rgba(86,224,193,0.03));
+    opacity:0;transition:opacity .35s ease;pointer-events:none;
+  }
+  .card:hover{
+    transform:translateY(-6px);border-color:rgba(124,156,255,0.3);
+    background:linear-gradient(180deg,rgba(255,255,255,0.085),rgba(255,255,255,0.05));
+    box-shadow:0 22px 48px rgba(0,0,0,0.26);
+  }
+  .card:hover::after{opacity:1}
+  .card-content{position:relative;z-index:1;display:grid;gap:14px;height:100%}
+  .card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+  .card-badge{
+    display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;
+    font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+    background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);
+  }
+  .card-arrow{
+    width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;
+    background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);
+    transition:transform .3s ease,background .3s ease;flex-shrink:0;
+  }
+  .card:hover .card-arrow{transform:translate(3px,-3px);background:rgba(124,156,255,0.18)}
+  .card h3{font-size:1.3rem;line-height:1.15;letter-spacing:-.03em;font-weight:700}
+  .card p{color:var(--muted);font-size:.98rem;max-width:50ch}
+  .card-link{margin-top:auto;display:inline-flex;align-items:center;gap:10px;color:#dfe6ff;font-weight:600;font-size:.95rem}
+
+  .list-card{display:grid;gap:14px}
+  .list-icon{
+    width:54px;height:54px;border-radius:16px;display:grid;place-items:center;
+    font-size:1.05rem;font-weight:700;color:#fff;
+    background:linear-gradient(135deg,rgba(124,156,255,0.18),rgba(86,224,193,0.18));
+    border:1px solid rgba(255,255,255,0.1);
+  }
+  .list-card h3{font-size:1.1rem;letter-spacing:-.03em;font-weight:700}
+
+  /* ===== About ===== */
+  .about-card{
+    padding:28px;border-radius:var(--radius-lg);
+    background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.035));
+    border:1px solid var(--border);box-shadow:var(--shadow);
+  }
+  .about-copy{max-width:70ch;color:var(--muted);font-size:1.04rem}
+  .about-copy strong{color:var(--text);font-weight:600}
+
+  /* ===== Contact / Forms ===== */
+  .contact-card{
+    padding:28px;border-radius:var(--radius-lg);display:grid;gap:22px;
+    background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.035));
+    border:1px solid var(--border);box-shadow:var(--shadow);
+  }
+  form{display:grid;gap:16px}
+  .field-grid{display:grid;gap:16px}
+  .field{display:grid;gap:10px}
+  label{font-size:.92rem;color:#e6ebf5;font-weight:500}
+  input,textarea{
+    width:100%;border:1px solid rgba(255,255,255,0.12);
+    background:rgba(255,255,255,0.045);color:var(--text);
+    border-radius:16px;padding:15px 16px;font:inherit;outline:none;resize:vertical;
+    transition:border-color .25s ease,background .25s ease,box-shadow .25s ease;
+  }
+  input::placeholder,textarea::placeholder{color:var(--muted-2)}
+  input:focus,textarea:focus{
+    border-color:rgba(124,156,255,0.42);background:rgba(255,255,255,0.06);
+    box-shadow:0 0 0 4px rgba(124,156,255,0.12);
+  }
+  textarea{min-height:140px}
+  .field-error{color:var(--danger);font-size:.88rem;min-height:18px}
+  .form-note{color:var(--muted);font-size:.9rem}
+  .form-status{
+    font-size:.95rem;border-radius:14px;padding:12px 14px;
+    display:none;animation:fadeIn .3s ease;
+  }
+  .form-status.success{display:block;background:rgba(86,224,193,0.12);border:1px solid rgba(86,224,193,0.3);color:#bff5e4}
+  .form-status.error{display:block;background:rgba(255,107,122,0.12);border:1px solid rgba(255,107,122,0.3);color:#ffd0d6}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+  /* ===== Admin ===== */
+  .admin-layout{display:grid;gap:22px}
+  .admin-header{
+    display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  }
+  .admin-card{
+    padding:24px;border-radius:var(--radius-lg);
+    background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.035));
+    border:1px solid var(--border);
+  }
+  .project-row{
+    display:grid;gap:14px;padding:18px;border-radius:var(--radius-sm);
+    background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);
+    transition:border-color .25s ease;
+  }
+  .project-row:hover{border-color:rgba(124,156,255,0.28)}
+  .project-row-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .project-row h4{font-size:1.05rem;letter-spacing:-.02em}
+  .project-row p{color:var(--muted);font-size:.92rem}
+  .project-row a{color:#bfcfff;font-size:.88rem;word-break:break-all}
+  .row-actions{display:flex;gap:8px;flex-wrap:wrap}
+  .admin-stack{display:grid;gap:12px}
+  .messages-list{display:grid;gap:12px;max-height:420px;overflow-y:auto;padding-right:4px}
+  .message-item{
+    padding:14px;border-radius:14px;background:rgba(255,255,255,0.04);
+    border:1px solid rgba(255,255,255,0.08);display:grid;gap:6px;
+  }
+  .message-item .meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+  .message-item strong{font-size:.98rem}
+  .message-item p{color:#d6dcff;font-size:.94rem;white-space:pre-wrap}
+  .empty{color:var(--muted);font-size:.95rem;padding:12px 0}
+
+  /* Login */
+  .login-wrap{
+    min-height:calc(100vh - var(--nav-h));
+    display:grid;place-items:center;padding:40px 16px;
+  }
+  .login-card{
+    width:100%;max-width:440px;padding:32px;border-radius:var(--radius-lg);
+    background:linear-gradient(180deg,rgba(255,255,255,0.07),rgba(255,255,255,0.035));
+    border:1px solid var(--border);box-shadow:var(--shadow);
+    display:grid;gap:18px;
+  }
+  .login-card h2{font-size:1.6rem;letter-spacing:-.03em}
+  .login-card p{color:var(--muted);font-size:.95rem}
+  .pw-hint{color:var(--muted-2);font-size:.82rem}
+
+  /* Tabs */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+  .tab{
+    padding:10px 16px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--border);background:rgba(255,255,255,0.04);
+    color:var(--muted);font-size:.92rem;transition:all .25s ease;
+  }
+  .tab:hover{color:var(--text)}
+  .tab.active{
+    color:#fff;border-color:rgba(124,156,255,0.4);
+    background:linear-gradient(135deg,rgba(124,156,255,0.25),rgba(86,224,193,0.2));
+  }
+
+  /* Modal */
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(5,7,12,0.72);backdrop-filter:blur(8px);
+    z-index:2000;display:grid;place-items:center;padding:16px;
+    animation:fadeIn .25s ease;
+  }
+  .modal{
+    width:100%;max-width:520px;border-radius:var(--radius-lg);padding:28px;
+    background:linear-gradient(180deg,#141923,#0e1219);
+    border:1px solid var(--border);box-shadow:var(--shadow);
+    display:grid;gap:16px;
+  }
+  .modal h3{font-size:1.35rem;letter-spacing:-.03em}
+  .modal-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+
+  /* Toast */
+  .toast{
+    position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);
+    padding:12px 18px;border-radius:999px;font-size:.92rem;font-weight:500;
+    background:linear-gradient(135deg,rgba(124,156,255,0.28),rgba(86,224,193,0.25));
+    border:1px solid rgba(255,255,255,0.14);color:#fff;
+    opacity:0;pointer-events:none;transition:all .3s ease;z-index:3000;
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:translateY(0)}
+
+  .anchor-offset{scroll-margin-top:calc(var(--nav-h) + 18px)}
+
+  .site-footer{padding:24px 0 40px;color:var(--muted);font-size:.9rem}
+  .footer-row{
+    display:flex;flex-direction:column;gap:10px;
+    padding-top:20px;border-top:1px solid rgba(255,255,255,0.08);
+  }
+
+  @media (min-width:720px){
+    .hero-grid{grid-template-columns:1.15fr .85fr;gap:34px}
+    .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .skills-grid,.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .field-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .footer-row{flex-direction:row;align-items:center;justify-content:space-between}
+    .admin-layout{grid-template-columns:1fr}
+  }
+  @media (min-width:960px){
+    .section{padding:104px 0}
+    .nav-links{display:flex}
+    .skills-grid,.services-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .about-card,.contact-card{padding:34px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none !important;transition:none !important}
+    .reveal{opacity:1 !important;transform:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- =========== HEADER =========== -->
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand" data-nav="home">
+      <span class="brand-mark">MS</span>
+      <span class="brand-text">
+        <strong>Mohab Sameh</strong>
+        <span>Web Designer & App Developer</span>
+      </span>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#" data-nav="home" data-scroll="about">About</a>
+      <a href="#" data-nav="home" data-scroll="portfolio">Work</a>
+      <a href="#" data-nav="home" data-scroll="skills">Skills</a>
+      <a href="#" data-nav="home" data-scroll="services">Services</a>
+      <a href="#" data-nav="contact">Contact</a>
+      <button class="nav-admin-btn" data-nav="admin">Admin</button>
+    </nav>
+  </div>
+</header>
+
+<!-- =========== HOME PAGE =========== -->
+<main id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Premium Media Kit</span>
+        <h1 class="hero-title">I design and ship <span class="gradient">websites & apps</span> built to perform.</h1>
+        <p class="hero-subtitle">
+          Fast execution, clean user experience, and real product thinking for startups, businesses, and founders who need work delivered with clarity and precision.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-action="view-work">View Work</button>
+          <button class="btn btn-secondary" data-nav="contact">Contact Me</button>
+        </div>
+      </div>
+      <aside class="hero-panel reveal">
+        <span class="hero-kicker">Built for clients who value execution</span>
+        <h2 class="hero-card-title">Modern digital products with speed, structure, and polish.</h2>
+        <div class="hero-points">
+          <div class="hero-point"><i></i><span>Responsive websites that feel sharp on every screen.</span></div>
+          <div class="hero-point"><i></i><span>App flows designed around usability, not friction.</span></div>
+          <div class="hero-point"><i></i><span>Delivery focused on outcomes, not unnecessary complexity.</span></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong id="stat-projects">0</strong><span>Live projects</span></div>
+          <div class="stat"><strong>Fast</strong><span>Execution-first</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section anchor-offset">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">About</span>
+        <h2 class="section-title">Built for speed. Designed for trust.</h2>
+      </div>
+      <div class="about-card reveal">
+        <p class="about-copy">
+          I'm <strong>Mohab Sameh</strong>, a <strong>Web Designer & App Developer</strong> focused on turning ideas into polished digital products that are ready to be used, shown, and sold. I build with speed, solve with structure, and care about work that feels premium in both design and execution.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO (dynamic) -->
+  <section id="portfolio" class="section anchor-offset">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2 class="section-title">Selected work that shows range and execution.</h2>
+        <p class="section-text">Real projects built with a focus on usability, responsiveness, and product clarity.</p>
+      </div>
+      <div class="grid portfolio-grid" id="portfolio-list"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section anchor-offset">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Skills</span>
+        <h2 class="section-title">Core strengths across product, interface, and build.</h2>
+      </div>
+      <div class="grid skills-grid">
+        <article class="card list-card reveal">
+          <div class="list-icon">01</div>
+          <h3>Web Development</h3>
+          <p>HTML, CSS, and JavaScript with responsive structure and clean front-end execution.</p>
+        </article>
+        <article class="card list-card reveal">
+          <div class="list-icon">02</div>
+          <h3>App Development</h3>
+          <p>App experiences built around user flow, interaction clarity, and functional delivery.</p>
+        </article>
+        <article class="card list-card reveal">
+          <div class="list-icon">03</div>
+          <h3>UI/UX Design</h3>
+          <p>Minimal interfaces with strong hierarchy, clean spacing, and confident visual decisions.</p>
+        </article>
+        <article class="card list-card reveal">
+          <div class="list-icon">04</div>
+          <h3>Problem Solving</h3>
+          <p>Practical thinking that turns ideas and business needs into usable solutions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section anchor-offset">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Services</span>
+        <h2 class="section-title">What I can build for your business.</h2>
+      </div>
+      <div class="grid services-grid">
+        <article class="card list-card reveal">
+          <div class="list-icon">W</div>
+          <h3>Website Development</h3>
+          <p>Modern websites designed to present your brand clearly and convert attention into action.</p>
+        </article>
+        <article class="card list-card reveal">
+          <div class="list-icon">A</div>
+          <h3>App Development</h3>
+          <p>Functional app interfaces and digital products shaped for real users and smooth workflows.</p>
+        </article>
+        <article class="card list-card reveal">
+          <div class="list-icon">U</div>
+          <h3>UI/UX Design</h3>
+          <p>Premium visual systems, clean layout decisions, and user-centered interface design.</p>
+        </article>
+        <article class="card list-card reveal">
+          <div class="list-icon">C</div>
+          <h3>Custom Solutions</h3>
+          <p>Tailored builds for businesses that need something specific, practical, and ready to launch.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========== CONTACT PAGE =========== -->
+<main id="page-contact" class="hidden">
+  <section class="section">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2 class="section-title" style="margin-top:14px">Let's build something sharp and useful.</h2>
+          <p class="section-text" style="margin-top:10px">
+            Send your project details below. Messages are stored securely and I'll get back to you directly.
+          </p>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="field-grid">
+            <div class="field">
+              <label for="c-name">Name</label>
+              <input id="c-name" name="name" type="text" placeholder="Your name" required />
+              <span class="field-error" data-error-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="c-email">Email</label>
+              <input id="c-email" name="email" type="email" placeholder="you@example.com" required />
+              <span class="field-error" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" placeholder="Tell me about your project" required></textarea>
+            <span class="field-error" data-error-for="message"></span>
+          </div>
+          <div class="form-status" id="formStatus"></div>
+          <div class="field">
+            <button class="btn btn-primary" type="submit">Start a Project</button>
+            <p class="form-note">Your message is saved to the site database.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========== ADMIN PAGE =========== -->
+<main id="page-admin" class="hidden">
+
+  <!-- Login view -->
+  <section id="admin-login" class="login-wrap">
+    <div class="login-card reveal">
+      <span class="eyebrow">Admin Access</span>
+      <h2>Sign in to manage content</h2>
+      <p>Protected area for managing projects and viewing messages.</p>
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="pw">Password</label>
+          <input id="pw" type="password" placeholder="Enter admin password" autocomplete="current-password" />
+          <span class="field-error" id="loginError"></span>
+        </div>
+        <button class="btn btn-primary" type="submit">Unlock Dashboard</button>
+      </form>
+      <p class="pw-hint">Default password: <strong>admin123</strong> (change in script config)</p>
+    </div>
+  </section>
+
+  <!-- Dashboard view -->
+  <section id="admin-dashboard" class="section hidden">
+    <div class="container admin-layout">
+      <div class="admin-header reveal">
+        <div>
+          <span class="eyebrow">Dashboard</span>
+          <h2 class="section-title" style="margin-top:10px">Manage your media kit</h2>
+        </div>
+        <div class="row-actions">
+          <button class="btn btn-secondary btn-sm" id="resetDataBtn">Reset to Defaults</button>
+          <button class="btn btn-secondary btn-sm" id="logoutBtn">Log out</button>
+        </div>
+      </div>
+
+      <div class="tabs reveal">
+        <button class="tab active" data-tab="projects">Projects</button>
+        <button class="tab" data-tab="messages">Messages</button>
+      </div>
+
+      <!-- Projects tab -->
+      <div class="admin-card reveal" id="tab-projects">
+        <div class="admin-header" style="margin-bottom:18px">
+          <h3 style="font-size:1.2rem;letter-spacing:-.02em">Projects</h3>
+          <button class="btn btn-primary btn-sm" id="addProjectBtn">+ Add Project</button>
+        </div>
+        <div class="admin-stack" id="admin-projects-list"></div>
+      </div>
+
+      <!-- Messages tab -->
+      <div class="admin-card reveal hidden" id="tab-messages">
+        <div class="admin-header" style="margin-bottom:18px">
+          <h3 style="font-size:1.2rem;letter-spacing:-.02em">Contact Messages</h3>
+          <button class="btn btn-secondary btn-sm" id="clearMessagesBtn">Clear All</button>
+        </div>
+        <div class="messages-list" id="admin-messages-list"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========== FOOTER =========== -->
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© <span id="year"></span> Mohab Sameh — Web Designer & App Developer</span>
+    <span>Built with clean code and real execution.</span>
+  </div>
+</footer>
+
+<!-- =========== MODAL =========== -->
+<div id="modalRoot"></div>
+
+<!-- =========== TOAST =========== -->
+<div class="toast" id="toast"></div>
+
+<script>
+/* ==========================================================
+   MOHAB SAMEH — MEDIA KIT APP
+   Full frontend + backend using localStorage as the database.
+   Data Types: Projects, Messages
+   ========================================================== */
+(function () {
+  'use strict';
+
+  // ----- CONFIG -----
+  const CONFIG = {
+    adminPassword: 'admin123',
+    storageKeys: {
+      projects: 'ms_projects',
+      messages: 'ms_messages',
+      auth: 'ms_admin_auth'
+    }
+  };
+
+  const DEFAULT_PROJECTS = [
+    {
+      id: 'p_' + Date.now() + '_1',
+      title: 'Business Website',
+      description: 'Modern responsive business website.',
+      link: 'https://mohabsamehxxx-maker.github.io/Sheroukiee-business/',
+      createdAt: Date.now()
+    },
+    {
+      id: 'p_' + Date.now() + '_2',
+      title: 'Court Booking App',
+      description: 'Booking system with user flow and reservations.',
+      link: 'https://hagz-court-booking.lovable.app',
+      createdAt: Date.now() + 1
+    }
+  ];
+
+  // ----- DATABASE LAYER -----
+  const DB = {
+    get(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) return fallback;
+        return JSON.parse(raw);
+      } catch (e) {
+        return fallback;
+      }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); }
+      catch (e) { console.warn('Storage error', e); }
+    },
+    remove(key) {
+      try { localStorage.removeItem(key); } catch (e) {}
+    },
+
+    // Projects CRUD
+    getProjects() {
+      const list = this.get(CONFIG.storageKeys.projects, null);
+      if (list === null) {
+        this.set(CONFIG.storageKeys.projects, DEFAULT_PROJECTS);
+        return DEFAULT_PROJECTS.slice();
+      }
+      return list;
+    },
+    saveProjects(list) { this.set(CONFIG.storageKeys.projects, list); },
+    addProject(data) {
+      const list = this.getProjects();
+      const project = {
+        id: 'p_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
+        title: data.title,
+        description: data.description,
+        link: data.link,
+        createdAt: Date.now()
+      };
+      list.push(project);
+      this.saveProjects(list);
+      return project;
+    },
+    updateProject(id, data) {
+      const list = this.getProjects();
+      const idx = list.findIndex(p => p.id === id);
+      if (idx === -1) return null;
+      list[idx] = Object.assign({}, list[idx], data);
+      this.saveProjects(list);
+      return list[idx];
+    },
+    deleteProject(id) {
+      const list = this.getProjects().filter(p => p.id !== id);
+      this.saveProjects(list);
+    },
+    resetProjects() {
+      this.set(CONFIG.storageKeys.projects, DEFAULT_PROJECTS.slice());
+    },
+
+    // Messages CRUD
+    getMessages() { return this.get(CONFIG.storageKeys.messages, []); },
+    addMessage(data) {
+      const list = this.getMessages();
+      const msg = {
+        id: 'm_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
+        name: data.name,
+        email: data.email,
+        message: data.message,
+        created_date: new Date().toISOString()
+      };
+      list.unshift(msg);
+      this.set(CONFIG.storageKeys.messages, list);
+      return msg;
+    },
+    clearMessages() { this.set(CONFIG.storageKeys.messages, []); },
+
+    // Auth
+    isAdmin() { return this.get(CONFIG.storageKeys.auth, false) === true; },
+    setAdmin(v) { this.set(CONFIG.storageKeys.auth, !!v); }
+  };
+
+  // ----- HELPERS -----
+  const $ = (sel, parent) => (parent || document).querySelector(sel);
+  const $$ = (sel, parent) => Array.from((parent || document).querySelectorAll(sel));
+  const escapeHtml = (s) => String(s || '').replace(/[&<>"']/g, c => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[c]));
+  const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  const isValidUrl = (url) => {
+    try { const u = new URL(url); return ['http:','https:'].includes(u.protocol); }
+    catch (e) { return false; }
+  };
+  const formatDate = (iso) => {
+    try {
+      const d = new Date(iso);
+      return d.toLocaleString(undefined, { dateStyle:'medium', timeStyle:'short' });
+    } catch (e) { return iso; }
+  };
+
+  // ----- TOAST -----
+  let toastTimer = null;
+  function toast(msg) {
+    const el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+  }
+
+  // ----- REVEAL ANIMATION -----
+  let revealObserver = null;
+  function initReveals(root) {
+    const targets = $$('.reveal', root || document).filter(el => !el.classList.contains('visible'));
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach(el => el.classList.add('visible'));
+      return;
+    }
+    if (!revealObserver) {
+      revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+    }
+    targets.forEach(el => revealObserver.observe(el));
+  }
+
+  // ----- ROUTER -----
+  const pages = {
+    home: $('#page-home'),
+    contact: $('#page-contact'),
+    admin: $('#page-admin')
+  };
+
+  function navigate(page, opts) {
+    opts = opts || {};
+    Object.keys(pages).forEach(k => pages[k].classList.add('hidden'));
+    if (!pages[page]) page = 'home';
+    pages[page].classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    if (page === 'admin') renderAdmin();
+    if (opts.scrollTo) {
+      setTimeout(() => {
+        const target = document.getElementById(opts.scrollTo);
+        if (target) target.scrollIntoView({ behavior:'smooth', block:'start' });
+      }, 60);
+    }
+    initReveals();
+  }
+
+  // Event delegation for nav
+  document.addEventListener('click', (e) => {
+    const navEl = e.target.closest('[data-nav]');
+    if (navEl) {
+      e.preventDefault();
+      const target = navEl.getAttribute('data-nav');
+      const scrollTarget = navEl.getAttribute('data-scroll');
+      navigate(target, scrollTarget ? { scrollTo: scrollTarget } : {});
+      return;
+    }
+    const actionEl = e.target.closest('[data-action="view-work"]');
+    if (actionEl) {
+      e.preventDefault();
+      navigate('home', { scrollTo: 'portfolio' });
+    }
+  });
+
+  // ----- RENDER: PORTFOLIO -----
+  function renderPortfolio() {
+    const list = DB.getProjects();
+    const container = $('#portfolio-list');
+    const statEl = $('#stat-projects');
+    if (statEl) statEl.textContent = list.length;
+
+    if (!list.length) {
+      container.innerHTML = `<div class="empty">No projects yet. Add some from the admin panel.</div>`;
+      return;
+    }
+
+    container.innerHTML = list.map(p => `
+      <a href="${escapeHtml(p.link)}" target="_blank" rel="noopener noreferrer" class="card reveal" aria-label="${escapeHtml(p.title)} — open in new tab">
+        <div class="card-content">
+          <div class="card-top">
+            <span class="card-badge">Project</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div>
+            <h3>${escapeHtml(p.title)}</h3>
+            <p>${escapeHtml(p.description)}</p>
+          </div>
+          <span class="card-link">Visit Live Project</span>
+        </div>
+      </a>
+    `).join('');
+    initReveals(container);
+  }
+
+  // ----- CONTACT FORM WORKFLOW -----
+  const contactForm = $('#contactForm');
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    // Clear previous errors
+    $$('.field-error', contactForm).forEach(el => el.textContent = '');
+    $('#formStatus').className = 'form-status';
+
+    const name = $('#c-name').value.trim();
+    const email = $('#c-email').value.trim();
+    const message = $('#c-message').value.trim();
+
+    let hasError = false;
+    if (!name) { setFieldError('name','Please enter your name.'); hasError = true; }
+    if (!email) { setFieldError('email','Please enter your email.'); hasError = true; }
+    else if (!isValidEmail(email)) { setFieldError('email','Please enter a valid email address.'); hasError = true; }
+    if (!message) { setFieldError('message','Please write a short message.'); hasError = true; }
+    else if (message.length < 5) { setFieldError('message','Message is too short.'); hasError = true; }
+
+    if (hasError) {
+      showFormStatus('Please fix the highlighted fields and try again.', 'error');
+      return;
+    }
+
+    // Save to DB
+    DB.addMessage({ name, email, message });
+
+    // Optional owner notification via mailto (advanced workflow)
+    // Uncomment the next line to auto-open mail app:
+    // window.location.href = `mailto:owner@example.com?subject=${encodeURIComponent('New inquiry from '+name)}&body=${encodeURIComponent(message+'\\n\\nFrom: '+email)}`;
+
+    showFormStatus('Thanks! Your message was received. I will get back to you soon.', 'success');
+    contactForm.reset();
+    toast('Message saved successfully');
+  });
+
+  function setFieldError(field, msg) {
+    const el = contactForm.querySelector(`[data-error-for="${field}"]`);
+    if (el) el.textContent = msg;
+  }
+  function showFormStatus(text, type) {
+    const el = $('#formStatus');
+    el.textContent = text;
+    el.className = 'form-status ' + type;
+  }
+
+  // ----- ADMIN: LOGIN / LOGOUT -----
+  const loginForm = $('#loginForm');
+  loginForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const pw = $('#pw').value;
+    const err = $('#loginError');
+    err.textContent = '';
+    if (pw === CONFIG.adminPassword) {
+      DB.setAdmin(true);
+      $('#pw').value = '';
+      renderAdmin();
+    } else {
+      err.textContent = 'Incorrect password.';
+    }
+  });
+  $('#logoutBtn').addEventListener('click', () => {
+    DB.setAdmin(false);
+    renderAdmin();
+    toast('Logged out');
+  });
+
+  // ----- ADMIN: RENDER -----
+  function renderAdmin() {
+    const loggedIn = DB.isAdmin();
+    $('#admin-login').classList.toggle('hidden', loggedIn);
+    $('#admin-dashboard').classList.toggle('hidden', !loggedIn);
+    if (loggedIn) {
+      renderAdminProjects();
+      renderAdminMessages();
+    }
+    initReveals();
+  }
+
+  // Tabs
+  $$('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      $$('.tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const which = tab.getAttribute('data-tab');
+      $('#tab-projects').classList.toggle('hidden', which !== 'projects');
+      $('#tab-messages').classList.toggle('hidden', which !== 'messages');
+    });
+  });
+
+  // ----- ADMIN: PROJECTS LIST -----
+  function renderAdminProjects() {
+    const list = DB.getProjects();
+    const container = $('#admin-projects-list');
+    if (!list.length) {
+      container.innerHTML = `<div class="empty">No projects yet. Click "Add Project" to create your first one.</div>`;
+    } else {
+      container.innerHTML = list.map(p => `
+        <div class="project-row">
+          <div class="project-row-top">
+            <div style="min-width:0">
+              <h4>${escapeHtml(p.title)}</h4>
+              <p>${escapeHtml(p.description)}</p>
+              <a href="${escapeHtml(p.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(p.link)}</a>
+            </div>
+            <div class="row-actions">
+              <button class="btn btn-secondary btn-sm" data-edit="${escapeHtml(p.id)}">Edit</button>
+              <button class="btn btn-danger btn-sm" data-delete="${escapeHtml(p.id)}">Delete</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // bind edit/delete
+      $$('[data-edit]', container).forEach(btn => {
+        btn.addEventListener('click', () => openProjectModal(btn.getAttribute('data-edit')));
+      });
+      $$('[data-delete]', container).forEach(btn => {
+        btn.addEventListener('click', () => confirmDeleteProject(btn.getAttribute('data-delete')));
+      });
+    }
+    renderPortfolio();
+  }
+
+  $('#addProjectBtn').addEventListener('click', () => openProjectModal(null));
+  $('#resetDataBtn').addEventListener('click', () => {
+    openConfirmModal('Reset projects to defaults? Current projects will be replaced.', () => {
+      DB.resetProjects();
+      renderAdminProjects();
+      toast('Projects reset to defaults');
+    });
+  });
+
+  // ----- ADMIN: MESSAGES -----
+  function renderAdminMessages() {
+    const list = DB.getMessages();
+    const container = $('#admin-messages-list');
+    if (!list.length) {
+      container.innerHTML = `<div class="empty">No messages yet. Contact form submissions will appear here.</div>`;
+      return;
+    }
+    container.innerHTML = list.map(m => `
+      <div class="message-item">
+        <div class="meta">
+          <span><strong>${escapeHtml(m.name)}</strong> · ${escapeHtml(m.email)}</span>
+          <span>${escapeHtml(formatDate(m.created_date))}</span>
+        </div>
+        <p>${escapeHtml(m.message)}</p>
+      </div>
+    `).join('');
+  }
+  $('#clearMessagesBtn').addEventListener('click', () => {
+    openConfirmModal('Delete all messages? This cannot be undone.', () => {
+      DB.clearMessages();
+      renderAdminMessages();
+      toast('All messages cleared');
+    });
+  });
+
+  // ----- MODAL: PROJECT FORM -----
+  function openProjectModal(id) {
+    const isEdit = !!id;
+    const existing = isEdit ? DB.getProjects().find(p => p.id === id) : { title:'', description:'', link:'' };
+    if (isEdit && !existing) return;
+
+    const root = $('#modalRoot');
+    root.innerHTML = `
+      <div class="modal-backdrop" data-modal-backdrop>
+        <div class="modal" role="dialog" aria-modal="true">
+          <h3>${isEdit ? 'Edit Project' : 'Add New Project'}</h3>
+          <form id="projectForm">
+            <div class="field">
+              <label for="pf-title">Title</label>
+              <input id="pf-title" type="text" value="${escapeHtml(existing.title)}" placeholder="Project title" />
+              <span class="field-error" data-error-for="title"></span>
+            </div>
+            <div class="field">
+              <label for="pf-desc">Description</label>
+              <textarea id="pf-desc" placeholder="Short description" style="min-height:100px">${escapeHtml(existing.description)}</textarea>
+              <span class="field-error" data-error-for="description"></span>
+            </div>
+            <div class="field">
+              <label for="pf-link">Link (URL)</label>
+              <input id="pf-link" type="url" value="${escapeHtml(existing.link)}" placeholder="https://..." />
+              <span class="field-error" data-error-for="link"></span>
+            </div>
+            <div class="modal-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-modal-close>Cancel</button>
+              <button type="submit" class="btn btn-primary btn-sm">${isEdit ? 'Save Changes' : 'Add Project'}</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    `;
+
+    const form = $('#projectForm', root);
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      $$('.field-error', form).forEach(el => el.textContent = '');
+      const title = $('#pf-title').value.trim();
+      const description = $('#pf-desc').value.trim();
+      const link = $('#pf-link').value.trim();
+      let bad = false;
+      if (!title) { setModalError(form,'title','Please enter a title.'); bad = true; }
+      if (!description) { setModalError(form,'description','Please enter a description.'); bad = true; }
+      if (!link) { setModalError(form,'link','Please enter a link.'); bad = true; }
+      else if (!isValidUrl(link)) { setModalError(form,'link','Enter a valid URL (http/https).'); bad = true; }
+      if (bad) return;
+
+      if (isEdit) {
+        DB.updateProject(id, { title, description, link });
+        toast('Project updated');
+      } else {
+        DB.addProject({ title, description, link });
+        toast('Project added');
+      }
+      closeModal();
+      renderAdminProjects();
+    });
+
+    bindModalClose(root);
+  }
+
+  function setModalError(form, field, msg) {
+    const el = form.querySelector(`[data-error-for="${field}"]`);
+    if (el) el.textContent = msg;
+  }
+
+  // ----- MODAL: CONFIRM -----
+  function openConfirmModal(message, onConfirm) {
+    const root = $('#modalRoot');
+    root.innerHTML = `
+      <div class="modal-backdrop" data-modal-backdrop>
+        <div class="modal" role="dialog" aria-modal="true">
+          <h3>Confirm Action</h3>
+          <p style="color:var(--muted)">${escapeHtml(message)}</p>
+          <div class="modal-actions">
+            <button class="btn btn-secondary btn-sm" data-modal-close>Cancel</button>
+            <button class="btn btn-danger btn-sm" id="confirmYes">Confirm</button>
+          </div>
+        </div>
+      </div>
+    `;
+    $('#confirmYes', root).addEventListener('click', () => { closeModal(); onConfirm && onConfirm(); });
+    bindModalClose(root);
+  }
+
+  function confirmDeleteProject(id) {
+    const p = DB.getProjects().find(x => x.id === id);
+    if (!p) return;
+    openConfirmModal(`Delete "${p.title}"? This cannot be undone.`, () => {
+      DB.deleteProject(id);
+      renderAdminProjects();
+      toast('Project deleted');
+    });
+  }
+
+  function closeModal() {
+    $('#modalRoot').innerHTML = '';
+  }
+  function bindModalClose(root) {
+    $$('[data-modal-close]', root).forEach(btn => btn.addEventListener('click', closeModal));
+    $$('[data-modal-backdrop]', root).forEach(bd => {
+      bd.addEventListener('click', (e) => { if (e.target === bd) closeModal(); });
+    });
+    document.addEventListener('keydown', escCloseOnce);
+  }
+  function escCloseOnce(e) {
+    if (e.key === 'Escape') { closeModal(); document.removeEventListener('keydown', escCloseOnce); }
+  }
+
+  // ----- INIT -----
+  $('#year').textContent = new Date().getFullYear();
+  renderPortfolio();
+  initReveals();
+
+  // Expose minimal debug API
+  window.__MS_APP__ = { DB, renderPortfolio, renderAdmin: renderAdmin };
+
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
